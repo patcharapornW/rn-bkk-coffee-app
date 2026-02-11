@@ -1,0 +1,13 @@
+//types.ts จะสร้าง type ขึ้นมาขึ้นมาใหม่ที่แนปกับข้อมูลใน database
+
+// แนบกับตาราง coffee_shops
+export type CoffeeShop = {
+  id: string;
+  name: string;
+  district: string;
+  description: string;
+  latitude: number;
+  longitude: number;
+  image_url: string;
+  phone: string; 
+};
